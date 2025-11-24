@@ -1,0 +1,190 @@
+/* 主容器 */
+.learn-container {
+  display: flex;
+  height: 100vh;
+  padding-top: 40px;
+}
+
+/* 时间轴侧边栏 */
+.timeline-container {
+  width: 200px;
+  padding: 20px;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0));
+  height: calc(100vh - 60px);
+  padding-top: 80px;
+}
+
+/* 时间轴 */
+.timeline {
+  position: relative;
+  padding-left: 6px;
+  margin-top: 5px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: -12;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: darkgray;
+}
+
+/* 内容区域 */
+.content-container {
+  flex: 1;
+  padding: 20px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+
+.stage-content {
+  width: 100%;
+  max-width: 1400px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  gap: 60px;
+}
+
+.image-container {
+  width: 100%;
+  aspect-ratio: 16/9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.learn-image {
+  width: 500px;
+  height: 350px;
+  object-fit: contain;
+}
+
+.text-container {
+  padding-top: 30%;
+  padding-right: 3%;
+} 
+
+.stage-name {
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.stage-intro {
+  font-size: 1.8rem;
+  color: white;
+  font-weight: 600;
+  font-family: serif;
+  padding-bottom: 15px;
+}
+
+.stage-text {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: lightgrey;
+  margin: 0;
+  font-family: serif;
+}
+
+/* 节点样式 */
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgb(68, 124, 193);
+  border: 2px solid darkgray;
+  margin: 0 auto;
+}
+
+.stage.active .dot {
+  background-color: rgb(68, 124, 193);
+}
+
+/* 时间轴节点 */
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+  padding-left: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -6;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: darkgrey;
+  transform: translateY(-50%);
+}
+
+/* 分支样式 */
+.timeline-branch {
+  position: relative;
+  margin-left: 20px;
+  padding-left: 20px;
+  margin-top: 40px;
+}
+
+.timeline-branch::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: darkgrey;
+}
+
+.timeline-branch .timeline-item {
+  margin-bottom: 25px;
+}
+
+.timeline-branch .timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+/* 标签样式 */
+.timeline-label {
+  color: darkgrey;
+  font-size: 1rem;
+  display: block;
+  line-height: 1.2;
+}
+
+/* 激活和悬停状态 */
+.timeline-item.active::before {
+  background-color: rgb(68, 124, 193);
+  transform: translateY(-50%);
+}
+
+.timeline-item:hover .timeline-label {
+  color: #0066ff;
+}
+
+.timeline-item:hover::before {
+  background-color: rgb(68, 124, 193);
+}
+
+.timeline-item.active .timeline-label {
+  color: rgb(68, 124, 193);
+  font-weight: 500;
+}
+
+.btn-next {
+  font-size: large !important;
+}
+.next-button {
+  padding-top: 10%;
+}

@@ -1,0 +1,104 @@
+<link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="row my-4">
+    <div class="col">
+        <div class="text-light quiz2-title">Question 2: Stellar Evolution Sequence</div>
+        <p class="quiz2-info">Drag and drop the celestial objects to their correct evolutionary sequence
+            <i class="bi bi-lightbulb-fill quiz-bulb" data-bs-toggle="tooltip" data-bs-placement="right"
+                title="Hover over items for hints."></i>
+        </p>
+    </div>
+    <div class="col d-flex align-items-center">
+        <!-- 进度条初始值设为50% -->
+        <div class="progress w-100">
+            <div class="progress-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" style="width: 50%"></div>
+        </div>
+    </div>
+</div>
+
+<div id="feedback-container" class="feedback-container hidden alert-success"></div>
+
+<!-- Draggable items bank -->
+<div class="item-bank">
+    <div id="items-container" class="items-container"></div>
+</div>
+
+<!-- First part - linear sequence -->
+<div class="sequence-container">
+    <div class="quiz2-sub">First Evolution Stage:</div>
+    <p class="quiz2-subinfo">Place these three objects in correct order:</p>
+    <div class="sequence-controls">
+    </div>
+
+    <div class="linear-sequence-container">
+        <div class="drop-sequence-first">
+            <div id="drop-sequence-first-0" class="drop-sequence"></div>
+            <div class="sequence-arrow">
+                <div class="arrow"></div>
+            </div>
+            <div id="drop-sequence-first-1" class="drop-sequence"></div>
+            <div class="sequence-arrow">
+                <div class="arrow"></div>
+            </div>
+            <div id="drop-sequence-first-2" class="drop-sequence"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Branching part -->
+<div class="sequence-container">
+    <div class="quiz2-sub">Three Possible End Points:</div>
+    <p class="quiz2-subinfo">After a specific stage, a star can evolve into one of these three objects (regardless of order):</p>
+
+    <div class="branching-container">
+        <div class="branching-arrows">
+            <div class="branch-line-center"></div>
+            <div class="branch-line-horizontal"></div>
+            <div class="branch-arrow-left"></div>
+            <div class="branch-arrow-center"></div>
+            <div class="branch-arrow-right"></div>
+        </div>
+
+        <div class="branch-outcomes">
+            <div class="branch-outcome">
+                <div id="drop-sequence-branches-0" class="drop-sequence"></div>
+            </div>
+            <div class="branch-outcome">
+                <div id="drop-sequence-branches-1" class="drop-sequence"></div>
+            </div>
+            <div class="branch-outcome">
+                <div id="drop-sequence-branches-2" class="drop-sequence"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="btns">
+    <button id="reset-button" class="button btn-secondary quiz2-btn">Reset</button>
+    <button id="check-button" class="button btn-primary quiz2-btn">Submit</button>
+</div>
+
+<!-- Completion info -->
+<div id="completion-info" class="completion-info hidden">
+    <h2>Correct Stellar Evolution Sequence:</h2>
+    <div class="evolution-explanation">
+        <h3>Linear Evolution:</h3>
+        <ol>
+            <li><strong>Nebula</strong> - A cloud of gas and dust in space</li>
+            <li><strong>Main Sequence Star</strong> - Like our Sun, fusing hydrogen into helium</li>
+            <li><strong>Red Giant</strong> - When the hydrogen fuel is depleted, the star expands</li>
+        </ol>
+        <h3>Possible End Points (depending on star mass):</h3>
+        <ul>
+            <li><strong>White Dwarf</strong> - For smaller stars, the exposed core cools down</li>
+            <li><strong>Neutron Star</strong> - For more massive stars, the core collapses further</li>
+            <li><strong>Black Hole</strong> - For the most massive stars, gravity creates a singularity</li>
+        </ul>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+{% endblock %}

@@ -1,0 +1,122 @@
+[
+    {
+        "title": "identify stellar stage",
+        "instruction": "Drag each label onto the matching star image.",
+        "draggables": {
+            "type": "text",
+            "content": [
+                "main sequence",
+                "nebula",
+                "white dwarf",
+                "red giant",
+                "neutron star",
+                "black hole"
+            ]
+        },
+        "droppables": {
+            "type": "flip-card",
+            "content": [
+                {
+                    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2022/05/12/763a81f1-d94a-4e00-ac19-055cb2079594/thumbnail/1280x720/0a67bdebdcdb91b7e1a391a5d87b1217/blackhole.png?v=7613930c2bdb7d1bf55be910a9b022f2",
+                    "answer": "black hole",
+                    "hint": "Gravity is so strong that not even light escapes."
+                },
+                {
+                    "image": "https://users.physics.unc.edu/~gcsloan/fun/figures/star_agb.gif",
+                    "answer": "red giant",
+                    "hint": "It's just Red & Giant."
+                },
+                {
+                    "image": "https://imgix.bustle.com/inverse/93/ea/4f/5e/b2eb/464a/85af/c8d3a2d4db35/754349mainbutterflynebulafullfull.jpeg?w=374&h=447&fit=crop&crop=faces&dpr=2",
+                    "answer": "nebula",
+                    "hint": "It's a space cloud."
+                },
+                {
+                    "image": "https://cff2.earth.com/uploads/2024/03/09174207/white-dwarf-stars.jpg",
+                    "answer": "white dwarf",
+                    "hint": "It's slowly cooling after the Main Sequence dies."
+                },
+                {
+                    "image": "https://www.cnet.com/a/img/resize/b43226626ec2e75bf86150661e80d022c3b73984/hub/2024/11/08/95427bc9-f72a-4860-ae81-e6a83d6dd8a9/neutron-star-gettyimages-1291354392.jpg?auto=webp&fit=crop&height=1200&width=1200",
+                    "answer": "neutron star",
+                    "hint": "It beams radio pulses."
+                },
+                {
+                    "image": "https://theplanets.org/123/2021/05/main-sequence-star-1024x683.png",
+                    "answer": "main sequence",
+                    "hint": "It's just like our Sun."
+                }
+            ]
+        },
+        "message": "Congratulations! You got all names. Now let's sort them by timeline!"
+    },
+    {
+        "title": "stellar evolution sequence",
+        "instruction": "Drag and drop the celestial objects to their correct evolutionary sequence.",
+        "draggables": {
+            "type": "card",
+            "content": [
+                {
+                    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2022/05/12/763a81f1-d94a-4e00-ac19-055cb2079594/thumbnail/1280x720/0a67bdebdcdb91b7e1a391a5d87b1217/blackhole.png?v=7613930c2bdb7d1bf55be910a9b022f2",
+                    "title": "black hole",
+                    "text": "Gravity is so strong that not even light escapes."
+                },
+                {
+                    "image": "https://users.physics.unc.edu/~gcsloan/fun/figures/star_agb.gif",
+                    "title": "red giant",
+                    "text": "It's just Red & Giant."
+                },
+                {
+                    "image": "https://imgix.bustle.com/inverse/93/ea/4f/5e/b2eb/464a/85af/c8d3a2d4db35/754349mainbutterflynebulafullfull.jpeg?w=374&h=447&fit=crop&crop=faces&dpr=2",
+                    "title": "nebula",
+                    "text": "It's a space cloud."
+                },
+                {
+                    "image": "https://cff2.earth.com/uploads/2024/03/09174207/white-dwarf-stars.jpg",
+                    "title": "white dwarf",
+                    "text": "It's slowly cooling after the Main Sequence dies."
+                },
+                {
+                    "image": "https://www.cnet.com/a/img/resize/b43226626ec2e75bf86150661e80d022c3b73984/hub/2024/11/08/95427bc9-f72a-4860-ae81-e6a83d6dd8a9/neutron-star-gettyimages-1291354392.jpg?auto=webp&fit=crop&height=1200&width=1200",
+                    "title": "neutron star",
+                    "text": "It beams radio pulses."
+                },
+                {
+                    "image": "https://theplanets.org/123/2021/05/main-sequence-star-1024x683.png",
+                    "title": "main sequence",
+                    "text": "It's just like our Sun."
+                }
+            ]
+        },
+        "droppables": {
+            "type": "slot",
+            "content": [
+                {
+                    "answer": "nebula",
+                    "hint": "Everything starts with a nebula."
+                },
+                {
+                    "answer": "main sequence",
+                    "hint": "Our sun born after the nebula."
+                },
+                {
+                    "answer": "red giant",
+                    "hint": "After the sun burns out, it gets red and giant."
+                },
+                {
+                    "answer": "white dwarf",
+                    "hint": "The planet then slowly cooling down."
+                },
+                {
+                    "answer": "neutron star",
+                    "hint": "Or it might keep spinning so fast that it beams pulses."
+                },
+                {
+                    "answer": "black hole",
+                    "hint": "Or its mass gets so high that could absorb light."
+                }
+            ]
+        },
+        "message": "Congratulations! You now know the Evolution of a Star!"
+    }
+]

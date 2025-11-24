@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="{{url_for('static', filename='quiz.css')}}">
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="row g-5 score-container">
+    <div class="col-md-6 d-flex flex-column justify-content-end align-items-end">
+        <h2 class="score-header">your total score:</h2>
+        <h6 class="score-info">Evaluated based on your 1st submission</h6>
+    </div>
+    <div class="col-md-6">
+        <h1 class="text-light score-value">{{ score }}/{{ total }}</h1>
+    </div>
+</div>
+
+<div class="row g-5 my-5">
+    <div class="col-md-6 d-flex justify-content-end">
+        <a class="btn btn-secondary px-4 py-2 fw-bold me-4" href="/quiz/1">take quiz again</a>
+    </div>
+    <div class="col-md-6">
+        <a class="btn btn-primary px-4 py-2 fw-bold ms-4" href="/">back to home page</a>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,56 @@
+{
+    "1": {
+        "stage": "1",
+        "name": "Nebula",
+        "image": "https://static1.squarespace.com/static/60d7296aaa6c862de19a7d3b/60d7a59c7320c60fed9d1ad5/6106d8c5d121a02875b274a6/1739393931251/m42-PI-alt2WM.jpg?format=1500w",
+        "intro": "Where everything starts",
+        "text": "A space cloud that gets squashed by gravity, becomes super hot, and turns into a shiny star!",
+        "next": "Next Stage",
+        "clicked": 0
+    },
+    "2": {
+        "stage": "2",
+        "name": "Main Sequence",
+        "image": "https://theplanets.org/123/2021/05/main-sequence-star-1024x683.png",
+        "intro": "2nd Stage",
+        "text": "Shines steadily by burning hydrogen, just like our Sun. Happy and stable for billions of years!",
+        "next": "Next Stage",
+        "clicked": 0
+    },
+    "3": {
+        "stage": "3",
+        "name": "Red Giant",
+        "image": "https://imageio.forbes.com/blogs-images/jamiecartereurope/files/2019/07/536_Sun.jpg?height=711&width=711&fit=bounds",
+        "intro": "3rd Stage",
+        "text": "The giant monsters of space—huge, bright, and burning fuel like crazy",
+        "next": "Next Stage (3 possible outcomes)",
+        "clicked": 0
+    },
+    "4": {
+        "stage": "4",
+        "name": "White Dwarf",
+        "image": "https://cff2.earth.com/uploads/2024/03/09174207/white-dwarf-stars.jpg",
+        "intro": "Low Mass",
+        "text": "When a star like the Sun dies, it leaves a super-dense white dwarf. Slowly cooling over billions of years.",
+        "next": "See High Mass outcomes",
+        "clicked": 0
+    },
+    "5": {
+        "stage": "5",
+        "name": "Neutron Star",
+        "image": "https://scitechdaily.com/images/Neutron-Star-Artists-Impression.jpg",
+        "intro": "High Mass 1",
+        "text": "Bigger stars explode and crush their core into a neutron star, spinning incredibly fast and beaming radio pulses.",
+        "next": "See Another High Mass outcomes",
+        "clicked": 0
+    },
+    "6": {
+        "stage": "6",
+        "name": "Black Hole",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg",
+        "intro": "High Mass 2",
+        "text": "The largest stars collapse into black holes—their gravity is so strong that not even light escapes",
+        "next": "Take the quiz!",
+        "clicked": 0
+    }
+}

@@ -1,0 +1,62 @@
+<link rel="stylesheet" href="{{url_for('static', filename='learn.css')}}">
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="learn-container">
+  <!-- 时间轴侧边栏 -->
+  <div class="timeline-container">
+    <div class="timeline">
+      {% set s = stage|int %}
+      <!-- 主要阶段 -->
+      <a href="/learn/1" class="timeline-item {% if s >= 1 %}active{% endif %}">
+        <div class="timeline-label">Nebula</div>
+      </a>
+      <a href="/learn/2" class="timeline-item {% if s >= 2 %}active{% endif %}">
+        <div class="timeline-label">Main Sequence</div>
+      </a>
+      <a href="/learn/3" class="timeline-item {% if s >= 3 %}active{% endif %}">
+        <div class="timeline-label">Red Giant</div>
+      </a>
+
+      <!-- 分支阶段 -->
+      <div class="timeline-branch">
+        <a href="/learn/4" class="timeline-item {% if s == 4 %}active{% endif %}">
+          <div class="timeline-label">White Dwarf</div>
+        </a>
+        <a href="/learn/5" class="timeline-item {% if s == 5 %}active{% endif %}">
+          <div class="timeline-label">Neutron Star</div>
+        </a>
+        <a href="/learn/6" class="timeline-item {% if s == 6 %}active{% endif %}">
+          <div class="timeline-label">Black Hole</div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 内容区域 -->
+  <div class="content-container">
+    <div class="stage-content">
+      <div class="image-container">
+        <h2 class="stage-name">{{ stars[stage].name }}</h2>
+        <img src="{{ stars[stage].image }}" alt="{{ stars[stage].name }}" class="learn-image" />
+      </div>
+      <div class="text-container">
+        <!-- <h2 class="stage-name">{{ stars[stage].name }}</h2> -->
+        <h4 class="stage-intro">{{ stars[stage].intro }}</h4>
+        <p class="stage-text">{{ stars[stage].text }}</p>
+
+        <div class="next-button">
+          {% if s < stars|length %} <a href="/learn/{{ s + 1 }}" class="btn btn-primary m-3 btn-next">
+            {{ stars[stage].next }} →
+            </a>
+            {% else %}
+            <a href="/quiz/1" class="btn btn-primary m-3 btn-next">
+              {{ stars[stage].next }} →
+            </a>
+            {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,126 @@
+.btn,
+h2 {
+    text-transform: capitalize;
+}
+
+.instruction {
+    color: lightgrey;
+}
+
+.progress {
+    background-color: darkgrey !important;
+}
+
+.progress-bar {
+    background-color: rgb(68, 124, 193) !important;
+}
+
+.info-icon {
+    color: rgb(100, 90, 175);
+}
+
+#congrats,
+#retry {
+    /* border: 1px solid rgb(107, 213, 114) !important; */
+    /* color:rgb(175, 253, 181); */
+    font-family: serif;
+    word-spacing: 0.0625rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.drag-drop-container {
+    background-color: rgba(15, 23, 42, 0.8);
+}
+
+#draggables {
+    min-height: 4rem;
+}
+
+.draggable,
+.droppable {
+    background-color: rgb(30, 41, 59);
+}
+
+.draggable:hover {
+    transform: translateY(-0.3rem);
+    box-shadow: 0 0.3rem 0.9rem rgb(68, 124, 193);
+    transition: all 0.2s ease-in-out;
+}
+
+.droppable-hover {
+    background-color: rgba(56, 189, 248, 0.2);
+    transform: scale(1.05);
+    transition: all 0.2s ease-in-out;
+}
+
+.flip-card {
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    object-fit: cover;
+}
+
+.status-icon {
+    position: absolute;
+    bottom: 0.5rem;
+    right: 0.5rem;
+    font-size: 2rem;
+}
+
+#reset-btn,
+#submit-btn {
+    font-size: 1.125rem;
+    font-weight: bold;
+    letter-spacing: 0.0625rem;
+}
+
+.score-container {
+    margin-top: 6rem !important;
+}
+
+.score-header {
+    color: lightgrey;
+    font-family: sans-serif;
+}
+
+.score-info {
+    color: darkgrey;
+    font-family: sans-serif;
+}
+
+.score-value {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 5rem;
+}
